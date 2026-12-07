@@ -1,0 +1,31 @@
+Area,Req ID,Requirement,MoSCoW,Phase,Notes / source,Jira
+Supplier records,SUP-01,The system shall create and maintain a unique record for each smallholder.,Must,1,Current supplier records,"SCRUM-10, 11, 12"
+Routes and points,RTE-01,The system shall allow authorised staff to create routes and assign collection points.,Must,1,Routes still to be confirmed (Q-04),SCRUM-10
+Routes and points,RTE-02,The collector app shall show the collector's assigned daily route and collection points.,Must,1,Client meeting notes,SCRUM-13
+Routes and points,RTE-03,"The collector app shall record a collection point as visited or skipped, with a reason where required.",Should,1,"Missed-collection problem; no live GPS (Q7, Q-12)",SCRUM-29
+Lorry and load,LRY-01,The system shall store each lorry's registration and maximum load capacity.,Must,1,Capacity must be known to manage full loads,–
+Lorry and load,LRY-02,The system shall link each collection record to its lorry load and retain its route details.,Must,1,Route records must not be mixed,"SCRUM-13, 16"
+Lorry and load,LRY-03,"The system should record load handovers between collectors: who handed over, who received, and when.",Should,1,Client meeting notes; process to confirm (Q-04),–
+Collection,COL-02,"The system shall record the date, time, collector, route, point, smallholder and lorry load for each collection.",Must,1,Traceability,"SCRUM-13, 15"
+Offline sync,SYN-01,The collector app shall save collection records on the device when there is no signal.,Must,2,Weak signal (N3); planned for the all-factory rollout,SCRUM-14
+Offline sync,SYN-02,The app shall sync saved records when the connection returns and prevent duplicate records.,Must,2,"Test retry, app restart and repeated sync",SCRUM-14
+Quality,QLT-01,The quality module shall record the inspection result for each lorry load.,Must,1,Quality checker module,SCRUM-16
+Quality,QLT-02,"The quality module shall record leaf-standard, moisture and damage results.",Must,1,Exact measures and units to confirm (Q-03),SCRUM-16
+Quality,QLT-03,The system shall record the approved load-level deduction and link it to the suppliers contributing to that load.,Must,1,Keep the current load-level rule unless the client changes it (Q4),SCRUM-17
+Quality,QLT-04,The system shall show each smallholder how the approved load deduction affects their accepted quantity.,Must,1,"Calculation and rounding need approval (Q-02, Q-03)","SCRUM-15, 17"
+Payments,PAY-01,The system shall store the approved monthly rate and the date it becomes effective.,Must,1,Rate set after the Colombo auction; formula and approver to confirm (Q-05),SCRUM-19
+Payments,PAY-02,The system shall calculate estimated earnings using approved quantities and the approved rate.,Must,1,Estimates clearly labelled versus final payment,SCRUM-20
+Payments,PAY-03,The system shall prepare a monthly payment statement for each smallholder.,Must,1,"Show quantity, rate, deductions and net amount",SCRUM-22
+Payments,PAY-04,"The system shall record payment method, payment date, amount and reference.",Must,1,"Cash, voucher or bank transfer; final list to confirm (Q-07)",SCRUM-30
+Advances,ADV-01,The system shall allow a smallholder to submit an advance request.,Must,1,Smallholder app,SCRUM-21
+Advances,ADV-02,The system shall show the previous six months of supply used for eligibility checking.,Must,1,Eligibility basis to confirm (Q-06),SCRUM-21
+Advances,ADV-03,The system shall calculate the advance limit using the approved income basis and approved percentage.,Must,1,60% was mentioned; not approved (Q-06),SCRUM-21
+Advances,ADV-04,The system shall require Finance Head approval before an advance is paid.,Must,1,Client meeting notes,SCRUM-21
+Advances,ADV-05,The system shall record the bank transfer and link the advance to the smallholder account.,Must,1,Bank API access not confirmed (N1),SCRUM-21
+Advances,ADV-06,The system shall track repayments and prevent the same advance amount being deducted twice.,Must,1,Important financial control,"SCRUM-20, 21"
+Complaints,CMP-01,The smallholder app shall allow a smallholder to submit a complaint and view its status.,Must,2,Planned for Phase 2; not in the Matara pilot,SCRUM-18
+Notifications,NOT-01,The system shall send approved collection and payment updates through the selected channel.,Should,1,In-app and push only; SMS excluded,SCRUM-33
+Notifications,NOT-02,The system should alert the right users through in-app and push notifications when a scheduled collection is not recorded.,Should,1,Define when a collection counts as missed,–
+Notifications,NOT-03,The system could let users choose notification types and frequency.,Could,1,Confirm preferences and channel limits (Q-10),–
+Reporting,RPT-01,"The portal shall show daily collection totals by factory, route and collector.",Must,1,Management visibility,SCRUM-32
+Reporting,RPT-02,The system shall prepare the current Tea Board return using the approved template.,Must,1,Template may change (N8); confirm with the Tea Board,SCRUM-31
